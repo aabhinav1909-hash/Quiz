@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beautiful Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="quiz-container">
+        <header>
+            <h1>Quiz App</h1>
+            <div class="progress-bar-container">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+            <p id="question-tracker">Question <span id="current-q">1</span> of <span id="total-q">5</span></p>
+        </header>
+
+        <main id="quiz-body">
+            <div class="timer-container">
+                ⏳ Time Left: <span id="time-left">10</span>s
+            </div>
+            <h2 id="question-text">Loading question...</h2>
+            <div id="options-container" class="options-container">
+                <!-- Options will be injected here -->
+            </div>
+            <button id="next-btn" class="hidden">Next Question</button>
+        </main>
+
+        <section id="result-screen" class="hidden">
+            <h2>Quiz Completed!</h2>
+            <div class="score-display">
+                <span id="final-score">0</span>
+            </div>
+            <p id="feedback-text"></p>
+            <button id="restart-btn">Play Again</button>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
